@@ -12809,5 +12809,262 @@
     "column": "thstrm_amount"
    }
   }
+ },
+ {
+  "period": "2026.09",
+  "year": 2026,
+  "month": 9,
+  "values": {
+   "revenue": 19364204000000,
+   "cost_of_sales": 17822065000000,
+   "gross_profit": 1542139000000,
+   "sga": 877680000000,
+   "operating_profit": 664459000000,
+   "net_income": 410099000000,
+   "net_income_owners": 327693000000,
+   "net_income_nci": 82406000000,
+   "assets": 27281373000000,
+   "liabilities": 16348379000000,
+   "equity": 10932994000000,
+   "current_assets": 20493462000000,
+   "current_liabilities": 13463225000000,
+   "cash": 3018756000000,
+   "short_term_deposits": 466241000000,
+   "trade_receivables": 6587874000000,
+   "contract_assets": 4518974000000,
+   "contract_liabilities": 2826687000000,
+   "customer_advances": 1097062000000,
+   "short_term_borrowings": 1888771000000,
+   "current_portion_ltd": 680639000000,
+   "bonds": 1410828000000,
+   "long_term_borrowings": 535961000000,
+   "operating_cashflow": -1970635000000,
+   "investing_cashflow": -365678000000,
+   "financing_cashflow": 620520000000,
+   "pretax_income": 676942000000,
+   "income_tax": 266843000000,
+   "inventories": 978730000000,
+   "ppe": 1882405000000,
+   "trade_payables": 3614380000000,
+   "equity_owners": 9029576000000,
+   "capex_ppe": 310135000000,
+   "capex_intangible": 8797000000,
+   "dep_amort": 156217000000,
+   "interest_expense": 136748000000
+  },
+  "sources": {
+   "revenue": "api",
+   "cost_of_sales": "api",
+   "gross_profit": "api",
+   "sga": "api",
+   "operating_profit": "api",
+   "net_income": "api",
+   "net_income_owners": "api",
+   "net_income_nci": "api",
+   "assets": "api",
+   "liabilities": "api",
+   "equity": "api",
+   "current_assets": "api",
+   "current_liabilities": "api",
+   "cash": "api",
+   "short_term_deposits": "api",
+   "trade_receivables": "api",
+   "contract_assets": "api",
+   "contract_liabilities": "api",
+   "customer_advances": "api",
+   "short_term_borrowings": "api",
+   "current_portion_ltd": "api",
+   "bonds": "api",
+   "long_term_borrowings": "api",
+   "operating_cashflow": "api",
+   "investing_cashflow": "api",
+   "financing_cashflow": "api",
+   "pretax_income": "api",
+   "income_tax": "api",
+   "inventories": "api",
+   "ppe": "api",
+   "trade_payables": "api",
+   "equity_owners": "api",
+   "capex_ppe": "api",
+   "capex_intangible": "api",
+   "dep_amort": "note",
+   "interest_expense": "note"
+  },
+  "receipt": "20261116001025",
+  "report_name": "분기보고서 (2026.09)",
+  "filed": "20261116",
+  "warnings": [],
+  "evidence": {
+   "revenue": {
+    "account_id": "ifrs-full_Revenue",
+    "account_name": "매출액",
+    "column": "thstrm_add_amount"
+   },
+   "cost_of_sales": {
+    "account_id": "ifrs-full_CostOfSales",
+    "account_name": "매출원가",
+    "column": "thstrm_add_amount"
+   },
+   "gross_profit": {
+    "account_id": "ifrs-full_GrossProfit",
+    "account_name": "매출총이익",
+    "column": "thstrm_add_amount"
+   },
+   "sga": {
+    "account_id": "ifrs-full_SellingGeneralAndAdministrativeExpense",
+    "account_name": "판매비와관리비",
+    "column": "thstrm_add_amount"
+   },
+   "operating_profit": {
+    "account_id": "dart_OperatingIncomeLoss",
+    "account_name": "영업이익(손실)",
+    "column": "thstrm_add_amount"
+   },
+   "net_income": {
+    "account_id": "ifrs-full_ProfitLoss",
+    "account_name": "분기순이익",
+    "column": "thstrm_add_amount"
+   },
+   "net_income_owners": {
+    "account_id": "ifrs-full_ProfitLossAttributableToOwnersOfParent",
+    "account_name": "지배기업의 소유주에게 귀속되는 분기순이익(손실)",
+    "column": "thstrm_add_amount"
+   },
+   "net_income_nci": {
+    "account_id": "ifrs-full_ProfitLossAttributableToNoncontrollingInterests",
+    "account_name": "비지배지분에 귀속되는 분기순이익(손실)",
+    "column": "thstrm_add_amount"
+   },
+   "assets": {
+    "account_id": "ifrs-full_Assets",
+    "account_name": "자산총계",
+    "column": "thstrm_amount"
+   },
+   "liabilities": {
+    "account_id": "ifrs-full_Liabilities",
+    "account_name": "부채총계",
+    "column": "thstrm_amount"
+   },
+   "equity": {
+    "account_id": "ifrs-full_Equity",
+    "account_name": "자본총계",
+    "column": "thstrm_amount"
+   },
+   "current_assets": {
+    "account_id": "ifrs-full_CurrentAssets",
+    "account_name": "유동 자산",
+    "column": "thstrm_amount"
+   },
+   "current_liabilities": {
+    "account_id": "ifrs-full_CurrentLiabilities",
+    "account_name": "유동 부채",
+    "column": "thstrm_amount"
+   },
+   "cash": {
+    "account_id": "ifrs-full_CashAndCashEquivalents",
+    "account_name": "현금및현금성자산",
+    "column": "thstrm_amount"
+   },
+   "short_term_deposits": {
+    "account_id": "ifrs-full_ShorttermDepositsNotClassifiedAsCashEquivalents",
+    "account_name": "단기금융상품",
+    "column": "thstrm_amount"
+   },
+   "trade_receivables": {
+    "account_id": "-표준계정코드 미사용-",
+    "account_name": "매출채권",
+    "column": "thstrm_amount"
+   },
+   "contract_assets": {
+    "account_id": "ifrs-full_CurrentContractAssets",
+    "account_name": "미청구공사",
+    "column": "thstrm_amount"
+   },
+   "contract_liabilities": {
+    "account_id": "ifrs-full_ContractLiabilitiesForPerformanceObligationsSatisfiedOverTime",
+    "account_name": "초과청구공사",
+    "column": "thstrm_amount"
+   },
+   "customer_advances": {
+    "account_id": "ifrs-full_CurrentAdvances",
+    "account_name": "공사및분양선수금",
+    "column": "thstrm_amount"
+   },
+   "short_term_borrowings": {
+    "account_id": "dart_CurrentLoansReceived",
+    "account_name": "단기차입금",
+    "column": "thstrm_amount"
+   },
+   "current_portion_ltd": {
+    "account_id": "ifrs-full_CurrentPortionOfLongtermBorrowings",
+    "account_name": "유동성장기부채",
+    "column": "thstrm_amount"
+   },
+   "bonds": {
+    "account_id": "ifrs-full_NoncurrentPortionOfNoncurrentBondsIssued",
+    "account_name": "비유동성 사채",
+    "column": "thstrm_amount"
+   },
+   "long_term_borrowings": {
+    "account_id": "ifrs-full_NoncurrentPortionOfNoncurrentLoansReceived",
+    "account_name": "장기차입금",
+    "column": "thstrm_amount"
+   },
+   "operating_cashflow": {
+    "account_id": "ifrs-full_CashFlowsFromUsedInOperatingActivities",
+    "account_name": "영업활동현금흐름",
+    "column": "thstrm_amount"
+   },
+   "investing_cashflow": {
+    "account_id": "ifrs-full_CashFlowsFromUsedInInvestingActivities",
+    "account_name": "투자활동현금흐름",
+    "column": "thstrm_amount"
+   },
+   "financing_cashflow": {
+    "account_id": "ifrs-full_CashFlowsFromUsedInFinancingActivities",
+    "account_name": "재무활동으로 인한 현금흐름",
+    "column": "thstrm_amount"
+   },
+   "pretax_income": {
+    "account_id": "ifrs-full_ProfitLossBeforeTax",
+    "account_name": "법인세비용차감전순이익(손실)",
+    "column": "thstrm_add_amount"
+   },
+   "income_tax": {
+    "account_id": "ifrs-full_IncomeTaxExpenseContinuingOperations",
+    "account_name": "법인세비용(수익)",
+    "column": "thstrm_add_amount"
+   },
+   "inventories": {
+    "account_id": "ifrs-full_Inventories",
+    "account_name": "재고자산",
+    "column": "thstrm_amount"
+   },
+   "ppe": {
+    "account_id": "ifrs-full_PropertyPlantAndEquipment",
+    "account_name": "유형자산",
+    "column": "thstrm_amount"
+   },
+   "trade_payables": {
+    "account_id": "ifrs-full_TradeAndOtherCurrentPayablesToTradeSuppliers",
+    "account_name": "매입채무",
+    "column": "thstrm_amount"
+   },
+   "equity_owners": {
+    "account_id": "ifrs-full_EquityAttributableToOwnersOfParent",
+    "account_name": "지배기업의 소유주에게 귀속되는 자본",
+    "column": "thstrm_amount"
+   },
+   "capex_ppe": {
+    "account_id": "ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+    "account_name": "유형자산의 취득",
+    "column": "thstrm_amount"
+   },
+   "capex_intangible": {
+    "account_id": "ifrs-full_PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities",
+    "account_name": "무형자산의 취득",
+    "column": "thstrm_amount"
+   }
+  }
  }
 ]

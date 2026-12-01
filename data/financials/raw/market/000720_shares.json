@@ -55,8 +55,7 @@
   "period": "2025.12"
  },
  "latest": {
-  "common": 111355765,
-  "preferred": 1054693,
-  "period": "2026.06"
+  "period": "2026",
+  "missing": true
  }
 }

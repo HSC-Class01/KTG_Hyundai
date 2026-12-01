@@ -1,5 +1,16 @@
 [
  {
+  "checked_at": "2026-12-02T01:08:51+09:00",
+  "new_filings": [
+   {
+    "rcept_no": "20261116001025",
+    "report_nm": "분기보고서 (2026.09)",
+    "rcept_dt": "20261116"
+   }
+  ],
+  "errors": 0
+ },
+ {
   "checked_at": "2026-11-01T15:09:34+09:00",
   "new_filings": [],
   "errors": 0

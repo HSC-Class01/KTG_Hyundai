@@ -1,14 +1,20 @@
 {
- "checked_at": "2026-11-01T15:09:34+09:00",
+ "checked_at": "2026-12-02T01:08:51+09:00",
  "mode": "online",
  "errors": [],
  "notes": [],
- "new_filings": [],
- "api_calls": 15,
- "archives_downloaded": 0,
+ "new_filings": [
+  {
+   "rcept_no": "20261116001025",
+   "report_nm": "분기보고서 (2026.09)",
+   "rcept_dt": "20261116"
+  }
+ ],
+ "api_calls": 17,
+ "archives_downloaded": 1,
  "archives_pending": 0,
- "periods": 66,
+ "periods": 67,
  "annual_rows": 16,
  "half_year_rows": 33,
- "quarter_rows": 66
+ "quarter_rows": 67
 }
